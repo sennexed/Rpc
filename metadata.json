@@ -1,0 +1,6 @@
+{
+  "name": "PresenceKit — Discord Rich Presence for Wispbyte",
+  "description": "Manage Discord Rich Presence via official OAuth2 headless sessions and generate a ready-to-deploy CommonJS Wispbyte bundle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
